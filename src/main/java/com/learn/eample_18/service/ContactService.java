@@ -6,10 +6,13 @@ import org.springframework.stereotype.Service;
 
 import com.learn.eample_18.model.Contact;
 
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
 @Service
 public class ContactService {
 
-Logger log = Logger.getLogger(ContactService.class.getName());
+
     public boolean saveMessageDetails(Contact contact){
         boolean isSaved = true;
 

@@ -11,9 +11,11 @@ import org.springframework.web.bind.annotation.RequestMethod;
 import com.learn.eample_18.model.Contact;
 import com.learn.eample_18.service.ContactService;
 
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
 @Controller
 public class ContactUsContrroller {
-    private static Logger log = Logger.getLogger(ContactUsContrroller.class.getName());
     //logger is used to log messages for a specific system or application component.
     //ContactUsContrroller.class.getName() gets the name of the class to associate log messages with it.
     //getLogger is a static method that retrieves a logger instance for the specified name.
